@@ -1,10 +1,10 @@
 package com.polymorphism;
 
-public class TestPolymorphism1 {
+public class TestPolymorphismDemo1 {
 
 	public static void main(String[] args) {
 		
-		TestPolymorphism1 p1 = new TestPolymorphism1();
+		TestPolymorphismDemo1 p1 = new TestPolymorphismDemo1();
 		System.out.println(p1); // address of the object
 		
 		System.out.println("Welcome to Polymorphism"); // String
