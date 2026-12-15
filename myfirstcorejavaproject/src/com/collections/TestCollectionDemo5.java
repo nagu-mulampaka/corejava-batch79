@@ -28,8 +28,14 @@ public class TestCollectionDemo5 {
 			System.out.println(name);
 		}
 		System.out.println("--------------------------");
+		
+		// Collection interface we cannot go on work with the for loop
+		// for(int i = 0; i<names.size(); i++) {
+		//	System.out.println(names[i]);
+		// }
 
 		// Returns an iterator over the elements in this collection.
+		// Iterator is the Universal Cursor 
 		System.out.println("====== Representing values using for Iterator ======");
 		Iterator<String> itr = names.iterator();
 		while (itr.hasNext()) {
@@ -39,9 +45,6 @@ public class TestCollectionDemo5 {
 				itr.remove();
 			}
 		}
-
 		System.out.println(names);
-
 	}
-
 }
